@@ -1,0 +1,7 @@
+{
+    "name": "matlubaqorayeva655-beep/bot",
+    "description": "Telegram bot",
+    "require": {
+        "php": ">=8.1"
+    }
+}
